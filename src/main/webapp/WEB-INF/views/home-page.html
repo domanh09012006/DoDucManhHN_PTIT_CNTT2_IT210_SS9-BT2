@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>RikkeiMall - Trang chủ</title>
+    </head>
+    <body>
+        <h1 th:text="${msg}">Chào khách lạ!</h1>
+        <hr>
+
+        <div style="border: 1px solid #ccc; padding: 15px; width: 300px;">
+            <h3>Sản phẩm: iPhone 15</h3>
+            <p>Giá: 25.000.000 VNĐ</p>
+
+            <form th:action="@{/cart/add}" method="post">
+                <input type="hidden" name="productId" value="iPhone 15">
+                <button type="submit">Thêm vào giỏ hàng</button>
+            </form>
+        </div>
+
+        <p><a th:href="@{/cart/checkout}">Xem giỏ hàng ngay</a></p>
+    </body>
+</html>

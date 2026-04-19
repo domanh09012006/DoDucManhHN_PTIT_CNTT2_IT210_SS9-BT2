@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Giỏ hàng của bạn</title>
+    </head>
+    <body>
+        <h1>Chi tiết giỏ hàng</h1>
+        <p style="color: green; font-weight: bold;" th:text="${message}"></p>
+        <ul>
+            <li th:each="item : ${cartItems}" th:text="${item}"></li>
+        </ul>
+        <hr>
+        <a th:href="@{/public/home}">Tiếp tục mua sắm</a>
+    </body>
+</html>
